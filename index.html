@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Lator Pilate</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet"> 
+</head>
+<body>
+
+  <!--  NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">PERSONALPORTFOLIO</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-container">
+      <!-- Left: Intro Text -->
+      <div class="hero-text">
+        <h1>Hi, I'm <span>Lator Pilate Nfor</span></h1>
+        <p>A Passionate Software Engineering Student</CITEC-HITM></p>
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="files/Lator_Pilate_CV.pdf" class="btn secondary" download>Download CV</a>
+      </div>
+
+      <!-- Right: Image -->
+      <div class="hero-image">
+        <img src="images/pilato2.jpg" alt="Lator Pilate.N">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a software engineering student currently undergoing a 2years HND program at CITEC-HITM specializing in web development, database systems,graphics designing
+      and problem-solving. I enjoy building modern, scalable applications using technologies
+      like HTML, CSS, PHP, JavaScript, and MySQL. I am passionate about creating impactful projects and
+      learning new tools every day.
+    </p>
+  </section>
+
+  <!--PROJECTS SECTION -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="images/gasdel.jpg" alt="Project 1" />
+        <h3>Gas Delivery System</h3>
+        <p>A web app that connects gas vendors with customers for delivery in Yaoundé.</p>
+        <a href="https://github.com/username/project1" target="_blank">GitHub</a>
+      </div>
+      <div class="project-card">
+        <img src="images/tasty.jpg" alt="Project 2" />
+        <h3>TastyBite Restorant Website </h3>
+        <p>This website is aimed at providing access to TastyBites restorant there by helping users to acess this restorant on the web, order for preffered meals and also make reservations in this particular restorant. </p>
+        <a href="https://github.com/username/project2" target="_blank">GitHub</a>
+      </div>
+      <div class="project-card">
+        <img src="images/pot.jpg" alt="Project 3" />
+        <h3>Portfolio Website</h3>
+        <p>Responsive personal portfolio website showcasing skills and projects.</p>
+        <a href="https://github.com/username/project3" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li><i class="fab fa-html5"></i> HTML5</li>
+      <li><i class="fab fa-css3-alt"></i> CSS3</li>
+      <li><i class="fab fa-js-square"></i> JavaScript</li>
+      <li><i class="fab fa-php"></i> PHP & MySQL</li>
+      <li><i class="fab fa-bootstrap"></i> Bootstrap</li>
+      <li><i class="fas fa-database"></i> Database Design</li>
+      <li><i class="fas fa-adobe illustrator"></i> AI Designs</li>
+      <li><i class="fas fa-photoshop"></i> Photoshop Designs</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form action="contact.php" method="POST">
+      <input type="text" name="name" placeholder=" Enter Your Name" required />
+      <input type="email" name="email" placeholder="Enter Your Email" required />
+      <textarea name="message" placeholder="Write Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>Or email me directly at: <a href="mailto:latorpilate@gmail.com">latorpilate@gmail.com</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Lator Pilate Nfor. All rights reserved.</p>
+  </footer>
+</body>
+</html>
